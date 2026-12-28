@@ -25,7 +25,7 @@ concurrency:
 jobs:
   build:
     name: Compile, archive and verify embedded Watch app
-    runs-on: macos-26
+    runs-on: macos-15 # Same native SDK targets; alternate hosted Mac image
     timeout-minutes: 25
     steps:
       - name: Checkout source
