@@ -20,7 +20,9 @@ struct PhoneHome: View {
     @ObservedObject var store: TrainingStore
     @State private var week = 1
     @State private var tab = 0
-    @State private var importing = false, exporting = false, info: String?
+    @State private var importing = false
+    @State private var exporting = false
+    @State private var info: String?
     @State private var backup = BackupDocument()
     var body: some View {
         TabView(selection: $tab) {
