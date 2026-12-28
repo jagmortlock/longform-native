@@ -1,0 +1,452 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		644032F41F2325C223F95B82 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Shared/Models.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		07931372BA0EA61D00D5C511 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Shared/Store.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		761E1B62E5DB0F2CDBC7FA30 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Shared/Theme.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		9C3EDB19CECF077C3FD3207D = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "iPhone/LongformPhone.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		5F0ED636158F319DFF6897C6 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Watch/LongformWatch.swift";
+			sourceTree = "SOURCE_ROOT";
+		};
+		C91AE2FE3D21F974B7671C19 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.json";
+			path = "Resources/programme.json";
+			sourceTree = "SOURCE_ROOT";
+		};
+		B2B68E549B1172AF29D39DF5 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "iPhone/Assets.xcassets";
+			sourceTree = "SOURCE_ROOT";
+		};
+		324FCE0AEE982E57C14057AF = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "Watch/Assets.xcassets";
+			sourceTree = "SOURCE_ROOT";
+		};
+		8364F2C1314C8B21C9A9DC6A = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			path = "Watch/Info.plist";
+			sourceTree = "SOURCE_ROOT";
+		};
+		DBE254B09DCC02A56A037555 = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "Longform.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		B44F2A684F528B332CC3651C = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "Longform Watch.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		FBDC4F23F93125BBEEAE800C = {
+			isa = "PBXGroup";
+			children = (
+				"DBE254B09DCC02A56A037555",
+				"B44F2A684F528B332CC3651C",
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		B28B7AF69320201D1CF206EB = {
+			isa = "PBXGroup";
+			children = (
+				"644032F41F2325C223F95B82",
+				"07931372BA0EA61D00D5C511",
+				"761E1B62E5DB0F2CDBC7FA30",
+				"9C3EDB19CECF077C3FD3207D",
+				"5F0ED636158F319DFF6897C6",
+				"C91AE2FE3D21F974B7671C19",
+				"B2B68E549B1172AF29D39DF5",
+				"324FCE0AEE982E57C14057AF",
+				"8364F2C1314C8B21C9A9DC6A",
+				"FBDC4F23F93125BBEEAE800C",
+			);
+			sourceTree = "<group>";
+		};
+		7B076E8D2DAB75A6E86674D2 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				DEVELOPMENT_LANGUAGE = "en";
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+			};
+			name = "Debug";
+		};
+		2D2562DD160FB8D9EFD55D57 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				DEVELOPMENT_LANGUAGE = "en";
+				GCC_C_LANGUAGE_STANDARD = "gnu17";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+			};
+			name = "Release";
+		};
+		831D5D50E3DCCA5F3B08F657 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"7B076E8D2DAB75A6E86674D2",
+				"2D2562DD160FB8D9EFD55D57",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		2BA41FD39C10481ECAF6752D = {
+			isa = "PBXBuildFile";
+			fileRef = "644032F41F2325C223F95B82";
+		};
+		5CB28812007C5F8A4670F892 = {
+			isa = "PBXBuildFile";
+			fileRef = "07931372BA0EA61D00D5C511";
+		};
+		4D15CC2FF83C748E797ABC42 = {
+			isa = "PBXBuildFile";
+			fileRef = "761E1B62E5DB0F2CDBC7FA30";
+		};
+		CFF1DB81DA1461A4CC21A8ED = {
+			isa = "PBXBuildFile";
+			fileRef = "9C3EDB19CECF077C3FD3207D";
+		};
+		EE39CA9C30CA0BC25E165BA5 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"2BA41FD39C10481ECAF6752D",
+				"5CB28812007C5F8A4670F892",
+				"4D15CC2FF83C748E797ABC42",
+				"CFF1DB81DA1461A4CC21A8ED",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		657997CD5AD6B25EFFF60799 = {
+			isa = "PBXBuildFile";
+			fileRef = "C91AE2FE3D21F974B7671C19";
+		};
+		B515A59D0D88ADBCB4002652 = {
+			isa = "PBXBuildFile";
+			fileRef = "B2B68E549B1172AF29D39DF5";
+		};
+		D1D98DC5FE6A614A795E5CE8 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"657997CD5AD6B25EFFF60799",
+				"B515A59D0D88ADBCB4002652",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E54D288103C7713A64894250 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8546CC654247388CE4190CD = {
+			isa = "PBXBuildFile";
+			fileRef = "B44F2A684F528B332CC3651C";
+			settings = {
+				ATTRIBUTES = (
+					"RemoveHeadersOnCopy",
+				);
+			};
+		};
+		1535F4FC5E77E060A33841EF = {
+			isa = "PBXCopyFilesBuildPhase";
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				"B8546CC654247388CE4190CD",
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFAEC1DAD95FE49AE6BD488E = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = "98F54143AB4E86B28C3AFEE0";
+			proxyType = 1;
+			remoteGlobalIDString = "CC5DFDCE979AD25E6E412BC0";
+			remoteInfo = "Longform Watch";
+		};
+		B02DCA58E9434E7539CDE925 = {
+			isa = "PBXTargetDependency";
+			target = "CC5DFDCE979AD25E6E412BC0";
+			targetProxy = "DFAEC1DAD95FE49AE6BD488E";
+		};
+		F72466805C643060D181D392 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "0.1.0";
+				PRODUCT_NAME = "Longform";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jagmorty.longform";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_CFBundleDisplayName = "Longform";
+				SDKROOT = "iphoneos";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = "Debug";
+		};
+		252F2EC09C2F1A85E7C7B432 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "0.1.0";
+				PRODUCT_NAME = "Longform";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jagmorty.longform";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_CFBundleDisplayName = "Longform";
+				SDKROOT = "iphoneos";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = "Release";
+		};
+		6AED0547FA88104A6B143659 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"F72466805C643060D181D392",
+				"252F2EC09C2F1A85E7C7B432",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		6C6EFC3253B1770F2B707CF5 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "6AED0547FA88104A6B143659";
+			buildPhases = (
+				"EE39CA9C30CA0BC25E165BA5",
+				"E54D288103C7713A64894250",
+				"D1D98DC5FE6A614A795E5CE8",
+				"1535F4FC5E77E060A33841EF",
+			);
+			buildRules = (
+			);
+			dependencies = (
+				"B02DCA58E9434E7539CDE925",
+			);
+			name = "Longform";
+			productName = "Longform";
+			productReference = "DBE254B09DCC02A56A037555";
+			productType = "com.apple.product-type.application";
+		};
+		707CD80896072984048509CF = {
+			isa = "PBXBuildFile";
+			fileRef = "644032F41F2325C223F95B82";
+		};
+		A6A715A4267CDF576D8D3C79 = {
+			isa = "PBXBuildFile";
+			fileRef = "07931372BA0EA61D00D5C511";
+		};
+		34794348DCD01493DE67853F = {
+			isa = "PBXBuildFile";
+			fileRef = "761E1B62E5DB0F2CDBC7FA30";
+		};
+		43DA12796A1F6867F490B6BF = {
+			isa = "PBXBuildFile";
+			fileRef = "5F0ED636158F319DFF6897C6";
+		};
+		33160B3224FD355EE1612F5C = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"707CD80896072984048509CF",
+				"A6A715A4267CDF576D8D3C79",
+				"34794348DCD01493DE67853F",
+				"43DA12796A1F6867F490B6BF",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AB475A1B873999530E601F4 = {
+			isa = "PBXBuildFile";
+			fileRef = "C91AE2FE3D21F974B7671C19";
+		};
+		C85ED797E369BBD879A3EF84 = {
+			isa = "PBXBuildFile";
+			fileRef = "324FCE0AEE982E57C14057AF";
+		};
+		0A4479EA03DC2515D75B4DAD = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"8AB475A1B873999530E601F4",
+				"C85ED797E369BBD879A3EF84",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECCC5916F8ED78771A3205CE = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFA0C430F4A55647AA99C45B = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "0.1.0";
+				PRODUCT_NAME = "Longform Watch";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jagmorty.longform.watchkitapp";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_CFBundleDisplayName = "Longform";
+				SDKROOT = "watchos";
+				TARGETED_DEVICE_FAMILY = "4";
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				WATCHOS_DEPLOYMENT_TARGET = "10.0";
+				INFOPLIST_FILE = "Watch/Info.plist";
+				SKIP_INSTALL = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = "Debug";
+		};
+		C98AE6D278AC2A8D4F7F16B0 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				MARKETING_VERSION = "0.1.0";
+				PRODUCT_NAME = "Longform Watch";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.jagmorty.longform.watchkitapp";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_CFBundleDisplayName = "Longform";
+				SDKROOT = "watchos";
+				TARGETED_DEVICE_FAMILY = "4";
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = "YES";
+				WATCHOS_DEPLOYMENT_TARGET = "10.0";
+				INFOPLIST_FILE = "Watch/Info.plist";
+				SKIP_INSTALL = "YES";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = "Release";
+		};
+		6ECC60E455DEC1A1AC7B72B9 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"AFA0C430F4A55647AA99C45B",
+				"C98AE6D278AC2A8D4F7F16B0",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		CC5DFDCE979AD25E6E412BC0 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "6ECC60E455DEC1A1AC7B72B9";
+			buildPhases = (
+				"33160B3224FD355EE1612F5C",
+				"ECCC5916F8ED78771A3205CE",
+				"0A4479EA03DC2515D75B4DAD",
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Longform Watch";
+			productName = "Longform Watch";
+			productReference = "B44F2A684F528B332CC3651C";
+			productType = "com.apple.product-type.application";
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = "YES";
+				LastSwiftUpdateCheck = "1600";
+				LastUpgradeCheck = "1600";
+				TargetAttributes = {
+					6C6EFC3253B1770F2B707CF5 = {
+						CreatedOnToolsVersion = "16.0";
+					};
+					CC5DFDCE979AD25E6E412BC0 = {
+						CreatedOnToolsVersion = "16.0";
+					};
+				};
+			};
+			buildConfigurationList = "831D5D50E3DCCA5F3B08F657";
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"en",
+				"Base",
+			);
+			mainGroup = "B28B7AF69320201D1CF206EB";
+			productRefGroup = "FBDC4F23F93125BBEEAE800C";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				"6C6EFC3253B1770F2B707CF5",
+				"CC5DFDCE979AD25E6E412BC0",
+			);
+		};
+	};
+	rootObject = "98F54143AB4E86B28C3AFEE0";
+}

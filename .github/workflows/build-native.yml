@@ -1,0 +1,109 @@
+name: Build LONGFORM iPhone + Apple Watch
+
+# Build on native source changes; manual runs remain available.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-native.yml'
+      - 'Shared/**'
+      - 'iPhone/**'
+      - 'Watch/**'
+      - 'Longform.xcodeproj/**'
+      - 'Resources/**'
+      - 'Tests/**'
+      - 'ci/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: longform-native-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Compile, archive and verify embedded Watch app
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Record Xcode and verify both SDKs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts
+          {
+            xcodebuild -version
+            xcodebuild -showsdks
+            xcrun --sdk iphoneos --show-sdk-version
+            xcrun --sdk watchos --show-sdk-version
+            xcodebuild -list -project Longform.xcodeproj
+          } 2>&1 | tee artifacts/toolchain.txt
+
+      - name: Validate source and run programme model tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 Tests/check_package.py
+          python3 -m unittest discover -s Tests -p 'test_verify_bundle.py' -v
+          bash Tests/run-model-tests.sh 2>&1 | tee artifacts/model-tests.txt
+
+      - name: Archive iPhone with physical-device Watch companion
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild archive \
+            -project Longform.xcodeproj \
+            -scheme Longform \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/Longform.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            2>&1 | tee artifacts/xcodebuild.log
+
+      - name: Verify and package unsigned device IPA
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash ci/package-unsigned.sh "$RUNNER_TEMP/Longform.xcarchive" artifacts
+          {
+            echo '### LONGFORM device build'
+            echo 'Both the iPhone and embedded Apple Watch executables and device platforms were verified.'
+            echo ''
+            echo '**Unsigned artifact. Not directly installable until signed with appropriate provisioning for both app targets.**'
+            echo ''
+            echo 'See build-manifest.json for the verified bundle identifiers, architectures, platforms, source-data hash and IPA checksum.'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload verified unsigned IPA and manifest
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Longform-iPhone-and-Watch-UNSIGNED-${{ github.run_number }}
+          path: |
+            artifacts/Longform-iPhone-and-Watch-UNSIGNED.ipa
+            artifacts/build-manifest.json
+            artifacts/sha256.txt
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+      - name: Upload build and test logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Longform-build-logs-${{ github.run_number }}
+          path: |
+            artifacts/toolchain.txt
+            artifacts/model-tests.txt
+            artifacts/xcodebuild.log
+          if-no-files-found: warn
+          retention-days: 14

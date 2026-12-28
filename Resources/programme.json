@@ -1,0 +1,752 @@
+{
+  "days": [
+    {
+      "id": "upper-a",
+      "name": "Upper A",
+      "weekday": "Monday",
+      "focus": "Chest & lats",
+      "exercises": [
+        {
+          "id": "incline-press",
+          "name": "Low-incline DB press",
+          "muscle": "Chest",
+          "sets": 3,
+          "range": [
+            6,
+            10
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 180,
+          "rir": "2→1",
+          "cue": "Descend until you feel a pec stretch, without anterior shoulder discomfort."
+        },
+        {
+          "id": "one-arm-pulldown",
+          "name": "One-arm cable lat pulldown",
+          "muscle": "Lats",
+          "sets": 3,
+          "range": [
+            8,
+            12
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 120,
+          "rir": "2→1",
+          "cue": "Allow a controlled overhead reach.",
+          "side": true
+        },
+        {
+          "id": "chest-row",
+          "name": "Chest-supported row",
+          "muscle": "Upper back",
+          "sets": 2,
+          "range": [
+            8,
+            12
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 120,
+          "rir": "2→1",
+          "cue": "Reach fully through the shoulder blades while keeping trunk support."
+        },
+        {
+          "id": "cable-fly",
+          "name": "Cable fly",
+          "muscle": "Chest",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-0",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Set cables to maintain tension at the bottom.",
+          "myo": true,
+          "side": false
+        },
+        {
+          "id": "bayesian-curl",
+          "name": "Bayesian cable curl",
+          "muscle": "Biceps",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-0",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Keep the upper arm slightly behind the torso.",
+          "myo": true,
+          "side": true
+        },
+        {
+          "id": "overhead-triceps",
+          "name": "Overhead cable triceps extension",
+          "muscle": "Triceps",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-0",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Use controlled deep elbow flexion overhead.",
+          "myo": true,
+          "side": false
+        },
+        {
+          "id": "behind-lateral",
+          "name": "Behind-body cable lateral raise",
+          "muscle": "Side delts",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-0",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Start with your arm slightly behind your body; avoid shrugging.",
+          "myo": true,
+          "side": true
+        }
+      ]
+    },
+    {
+      "id": "lower-a",
+      "name": "Lower A",
+      "weekday": "Tuesday",
+      "focus": "Quads & hamstrings",
+      "exercises": [
+        {
+          "id": "hack-squat",
+          "name": "Deep hack squat",
+          "muscle": "Quads",
+          "sets": 3,
+          "range": [
+            6,
+            10
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 180,
+          "rir": "2→1",
+          "cue": "Use maximum controlled, pain-free knee and hip flexion."
+        },
+        {
+          "id": "rdl",
+          "name": "Romanian deadlift",
+          "muscle": "Hamstrings",
+          "sets": 3,
+          "range": [
+            6,
+            10
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 180,
+          "rir": "2→1",
+          "cue": "Stop at the hamstring stretch before spinal position changes; never bounce."
+        },
+        {
+          "id": "seated-leg-curl",
+          "name": "Seated leg curl",
+          "muscle": "Hamstrings",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Maintain hip flexion; do not lift your hips.",
+          "myo": true,
+          "side": false
+        },
+        {
+          "id": "leg-extension",
+          "name": "Leg extension",
+          "muscle": "Quads",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 90,
+          "rir": "1–2",
+          "cue": "Control knee flexion; no bouncing."
+        },
+        {
+          "id": "standing-calf",
+          "name": "Standing calf raise",
+          "muscle": "Calves",
+          "sets": 3,
+          "range": [
+            8,
+            12
+          ],
+          "tempo": "3-2-1-1",
+          "rest": 120,
+          "rir": "1–2",
+          "cue": "Hold the controlled dorsiflexed bottom for two seconds."
+        },
+        {
+          "id": "crunch",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 90,
+          "rir": "1–2",
+          "cue": "Controlled spinal flexion and extension."
+        }
+      ]
+    },
+    {
+      "id": "upper-b",
+      "name": "Upper B",
+      "weekday": "Thursday",
+      "focus": "Balanced upper body",
+      "exercises": [
+        {
+          "id": "chest-press",
+          "name": "Converging chest press / deficit push-up",
+          "muscle": "Chest",
+          "sets": 3,
+          "range": [
+            8,
+            12
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 180,
+          "rir": "2→1",
+          "cue": "Controlled deep chest stretch.",
+          "options": [
+            "Converging chest press",
+            "Deficit push-up"
+          ]
+        },
+        {
+          "id": "neutral-pulldown",
+          "name": "Neutral-grip pulldown",
+          "muscle": "Lats",
+          "sets": 3,
+          "range": [
+            8,
+            12
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 120,
+          "rir": "2→1",
+          "cue": "Allow full overhead reach."
+        },
+        {
+          "id": "high-row",
+          "name": "Chest-supported high row",
+          "muscle": "Upper back",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 120,
+          "rir": "1–2",
+          "cue": "Reach forward between repetitions."
+        },
+        {
+          "id": "incline-curl",
+          "name": "Incline DB curl",
+          "muscle": "Biceps",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 90,
+          "rir": "1",
+          "cue": "Keep shoulders extended."
+        },
+        {
+          "id": "overhead-triceps",
+          "name": "Overhead cable triceps extension",
+          "muscle": "Triceps",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "2-1-1-0",
+          "rest": 90,
+          "rir": "1",
+          "cue": "Maintain a controlled long-head stretch."
+        },
+        {
+          "id": "behind-lateral",
+          "name": "Behind-body cable lateral raise",
+          "muscle": "Side delts",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-0",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Avoid shrugging; keep the stretched position controlled.",
+          "myo": true,
+          "side": true
+        },
+        {
+          "id": "reverse-fly",
+          "name": "Reverse cable fly",
+          "muscle": "Rear delts",
+          "sets": 2,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 90,
+          "rir": "1–2",
+          "cue": "Control reach across the torso."
+        }
+      ]
+    },
+    {
+      "id": "lower-b",
+      "name": "Lower B",
+      "weekday": "Friday",
+      "focus": "Glutes & quads",
+      "exercises": [
+        {
+          "id": "leg-press",
+          "name": "Deep leg press",
+          "muscle": "Quads",
+          "sets": 3,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 180,
+          "rir": "2→1",
+          "cue": "Deep hip and knee flexion without pelvic roll."
+        },
+        {
+          "id": "split-squat",
+          "name": "Bulgarian split squat",
+          "muscle": "Glutes",
+          "sets": 2,
+          "range": [
+            8,
+            12
+          ],
+          "tempo": "3-1-1-0",
+          "rest": 180,
+          "rir": "1–2",
+          "cue": "Long stride, controlled deep hip flexion.",
+          "side": true
+        },
+        {
+          "id": "hip-extension",
+          "name": "45° hip extension / DB RDL",
+          "muscle": "Hamstrings & glutes",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "3-1-1-1",
+          "rest": 120,
+          "rir": "1–2",
+          "cue": "Stretch hamstrings and glutes without lumbar flexion.",
+          "options": [
+            "45° hip extension",
+            "DB Romanian deadlift"
+          ]
+        },
+        {
+          "id": "seated-leg-curl",
+          "name": "Seated leg curl",
+          "muscle": "Hamstrings",
+          "sets": 2,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 90,
+          "rir": "1",
+          "cue": "Keep the hips flexed for a long hamstring position."
+        },
+        {
+          "id": "leg-extension",
+          "name": "Leg extension",
+          "muscle": "Quads",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Smooth bottom transition.",
+          "myo": true,
+          "side": false
+        },
+        {
+          "id": "standing-calf",
+          "name": "Standing calf raise",
+          "muscle": "Calves",
+          "sets": 3,
+          "range": [
+            10,
+            15
+          ],
+          "tempo": "3-2-1-1",
+          "rest": 120,
+          "rir": "1",
+          "cue": "Deep, pain-free dorsiflexion."
+        },
+        {
+          "id": "adductor",
+          "name": "Adductor machine",
+          "muscle": "Adductors",
+          "sets": 1,
+          "range": [
+            12,
+            20
+          ],
+          "tempo": "2-1-1-1",
+          "rest": 20,
+          "rir": "1 activation; 0–1 clusters",
+          "cue": "Start from a tolerable wide position.",
+          "myo": true,
+          "side": false
+        }
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "name": "Foundation",
+      "goal": "Establish loads & repeatable form",
+      "rir": "3 RIR compounds · 2 RIR isolations",
+      "clusters": 3,
+      "range": "3",
+      "volume": 1,
+      "partials": false
+    },
+    {
+      "week": 2,
+      "name": "Build",
+      "goal": "Beat reps with the same ROM",
+      "rir": "2–3 RIR",
+      "clusters": 4,
+      "range": "3–4",
+      "volume": 1,
+      "partials": false
+    },
+    {
+      "week": 3,
+      "name": "Accumulate",
+      "goal": "High stimulus; add work only if recovery is excellent",
+      "rir": "1–2 RIR",
+      "clusters": 4,
+      "range": "4",
+      "volume": 1,
+      "partials": true
+    },
+    {
+      "week": 4,
+      "name": "Pivot",
+      "goal": "Reduce fatigue · about 70% normal sets",
+      "rir": "3 RIR",
+      "clusters": 3,
+      "range": "2–3",
+      "volume": 0.7,
+      "partials": false
+    },
+    {
+      "week": 5,
+      "name": "Rebuild",
+      "goal": "Start the second build",
+      "rir": "~2 RIR",
+      "clusters": 4,
+      "range": "3–4",
+      "volume": 1,
+      "partials": false
+    },
+    {
+      "week": 6,
+      "name": "Overload",
+      "goal": "Progress reps or load; add sets only if recovered",
+      "rir": "1–2 RIR",
+      "clusters": 5,
+      "range": "4–5",
+      "volume": 1,
+      "partials": false
+    },
+    {
+      "week": 7,
+      "name": "Peak stimulus",
+      "goal": "Highest recoverable week",
+      "rir": "~1 RIR compounds · 0–1 selected isolations",
+      "clusters": 5,
+      "range": "3–5",
+      "volume": 1,
+      "partials": true
+    },
+    {
+      "week": 8,
+      "name": "Deload",
+      "goal": "About half normal sets · no myo-reps or finishers",
+      "rir": "3–4 RIR",
+      "clusters": 0,
+      "range": "None",
+      "volume": 0.5,
+      "partials": false
+    }
+  ],
+  "formDemos": {
+    "incline-press": {
+      "title": "Incline dumbbell press",
+      "video": "5CECBjd7HLQ",
+      "channel": "Renaissance Periodization",
+      "setup": "Set a low incline (roughly 15–30°). Plant your feet; keep your upper back supported, elbows slightly tucked and wrists stacked over elbows.",
+      "stretch": "Lower the dumbbells beside your upper chest until you feel a controlled pec stretch. Stop before shoulder pain or loss of position.",
+      "finish": "Press up and slightly inward over your chest; lower slowly back to the same depth.",
+      "avoid": "Don't flare elbows straight out, bounce at the bottom, or force shoulder extension."
+    },
+    "one-arm-pulldown": {
+      "title": "Single-arm lat pulldown",
+      "video": "8eG33PwWPHc",
+      "channel": "Renaissance Periodization",
+      "setup": "Use a single high cable handle; sit or kneel with a stable, braced torso and neutral wrist.",
+      "stretch": "Let the working arm reach overhead with the shoulder blade moving naturally upward. Keep tension without twisting or arching.",
+      "finish": "Drive the elbow down towards your hip; return to the overhead reach under control.",
+      "avoid": "Don't yank the handle, rotate your torso or pull your elbow excessively behind you."
+    },
+    "chest-row": {
+      "title": "Chest-supported row",
+      "video": "0UBRfiO4zDs",
+      "channel": "Renaissance Periodization",
+      "setup": "Set up against the chest pad with your feet supported and the handles within easy reach.",
+      "stretch": "Let your arms extend and shoulder blades glide forward without lifting your chest from the support.",
+      "finish": "Pull your elbows back and squeeze the upper back; pause briefly, then reach forward again.",
+      "avoid": "Don't lift your chest, jerk the handles or shrug your shoulders."
+    },
+    "cable-fly": {
+      "title": "Cable fly",
+      "video": "4mfLHnFL0Uw",
+      "channel": "Renaissance Periodization",
+      "setup": "Stand in a staggered stance between cables; use a slight bend in the elbows that stays consistent.",
+      "stretch": "Open the arms in a wide, comfortable arc until your chest is stretched under cable tension.",
+      "finish": "Sweep the hands together in front of the chest, then take the same arc back slowly.",
+      "avoid": "Don't turn it into a press, force the arms behind your torso or snap the elbows straight."
+    },
+    "bayesian-curl": {
+      "title": "Bayesian cable curl",
+      "video": "6TvtR2N9_eg",
+      "channel": "Chris Gates Fitness",
+      "setup": "Set a low pulley behind you, step forward and hold the handle with your palm facing up. Keep your working upper arm slightly behind your torso.",
+      "stretch": "Straighten the elbow under control with the shoulder held gently extended; feel the biceps lengthen while the cable stays taut.",
+      "finish": "Curl by bending the elbow, keeping the upper arm mostly still, then lower to the same stretch.",
+      "avoid": "Don't swing the upper arm forward, arch your back or force the shoulder behind you.",
+      "extra": {
+        "video": "j5f_0rNkPwU",
+        "title": "Biceps exercises with a deep stretch (includes Bayesian curls)",
+        "channel": "Jeff Nippard"
+      }
+    },
+    "overhead-triceps": {
+      "title": "Cable overhead triceps extension",
+      "video": "1u18yJELsh0",
+      "channel": "Renaissance Periodization",
+      "setup": "Face away from the cable with a stable stance. Raise your upper arms into a comfortable overhead position and brace the torso.",
+      "stretch": "Bend the elbows so your hands move behind your head. Feel the long head of the triceps lengthen; keep your upper arms supported by muscular control.",
+      "finish": "Extend at the elbows without moving the upper arms substantially; return slowly into deep, comfortable elbow flexion.",
+      "avoid": "Don't flare the elbows excessively, arch the lower back or wrench into a painful stretch."
+    },
+    "behind-lateral": {
+      "title": "Single-arm cable lateral raise facing away",
+      "video": "DXPQTOV-s9g",
+      "channel": "Physique Development",
+      "setup": "Stand slightly in front of the cable with the working arm near or a little behind your side, depending on shoulder comfort. Keep a soft elbow bend.",
+      "stretch": "Lower the arm towards your side and slightly across or behind your body while the cable still pulls on the side delt.",
+      "finish": "Raise the arm out in the shoulder's natural plane to about shoulder height; lower slowly without shrugging.",
+      "avoid": "Don't swing, chase extreme behind-body range or lift through shoulder pain.",
+      "extra": {
+        "video": "SgyUoY0IZ7A",
+        "title": "Behind-the-back cuffed lateral raise",
+        "channel": "Jeff Nippard",
+        "start": 546
+      }
+    },
+    "hack-squat": {
+      "title": "Hack squat",
+      "video": "rYgNArpwE7E",
+      "channel": "Renaissance Periodization",
+      "setup": "Adjust the sled safety stops. Place feet securely on the platform with shoulder blades and pelvis supported by the pad.",
+      "stretch": "Lower slowly into knee and hip flexion, keeping heels planted and knees tracking in the direction of the toes. Stop before the pelvis rolls or pain appears.",
+      "finish": "Drive through the whole foot to rise smoothly, keeping the knees controlled.",
+      "avoid": "Don't bounce from the bottom, let heels lift or let your knees collapse inward."
+    },
+    "rdl": {
+      "title": "Romanian deadlift",
+      "video": "_oyxCn2iSjU",
+      "channel": "Jeff Nippard",
+      "setup": "Hold the bar close to the thighs, feet about hip width, knees softly bent and torso braced.",
+      "stretch": "Push hips rearward with a relatively constant knee bend. Lower the bar close to the legs until hamstrings are stretched, before your spinal position changes.",
+      "finish": "Bring hips forward to stand tall without leaning back; repeat with a controlled hip hinge.",
+      "avoid": "Don't chase the floor, round the lower back, bend the knees into a squat or bounce."
+    },
+    "seated-leg-curl": {
+      "title": "Seated leg curl",
+      "video": "Orxowest56U",
+      "channel": "Renaissance Periodization",
+      "setup": "Align the machine pivot with your knee joint, secure the thigh pad and place the roller just above the heel. Keep your hips against the seat.",
+      "stretch": "Allow the knees to straighten in the hip-flexed seated position, maintaining load and comfortable hamstring tension.",
+      "finish": "Curl the roller down by bending the knees, then slowly allow the legs to extend again.",
+      "avoid": "Don't lift your hips, swing the weight or hyperextend the knees."
+    },
+    "leg-extension": {
+      "title": "Leg extension",
+      "video": "m0FOpMEgero",
+      "channel": "Renaissance Periodization",
+      "setup": "Set the backrest and seat so the knee joint aligns with the pivot and the roller sits above the ankle. Hold the handles for support.",
+      "stretch": "Lower the roller into controlled knee flexion as far as the machine and your joints comfortably allow.",
+      "finish": "Straighten the knees smoothly, stopping short of a forceful lockout, then lower with tension.",
+      "avoid": "Don't kick the weight, lift your hips or let the load drop suddenly."
+    },
+    "standing-calf": {
+      "title": "Standing calf raise",
+      "video": "MAMzF7iZNkc",
+      "channel": "Bodybuilding.com",
+      "setup": "Stand with balls of your feet securely on the step and shoulders beneath the pads. Keep knees extended but not forced into hyperextension.",
+      "stretch": "Lower the heels beneath the step to a comfortable ankle dorsiflexion. Hold the bottom position for your prescribed two seconds without bouncing.",
+      "finish": "Rise through the balls of the feet, then lower slowly through the same range.",
+      "avoid": "Don't bounce, roll the ankles, bend the knees to cheat, or enter a painful stretch."
+    },
+    "crunch": {
+      "title": "Kneeling rope cable crunch",
+      "video": "6GMKPQVERzw",
+      "channel": "Renaissance Periodization",
+      "setup": "Kneel facing the high cable; hold the rope near the temples, with hips and pelvis steady.",
+      "stretch": "Return to a controlled, relatively tall torso until the abdominals lengthen. Keep the ribs controlled rather than excessively arching your back.",
+      "finish": "Curl the ribcage toward the pelvis using abdominal flexion; reverse the movement smoothly.",
+      "avoid": "Don't just hinge at the hips, pull the rope down with your arms or yank your neck."
+    },
+    "chest-press": {
+      "title": "Converging chest press",
+      "video": "IioHb4etulU",
+      "channel": "Matrix Fitness",
+      "setup": "Adjust the seat so the handles align roughly with the mid-chest. Keep feet planted and back supported.",
+      "stretch": "Allow the handles to travel back until you feel the pecs lengthen, with wrists over elbows and no shoulder discomfort.",
+      "finish": "Press the handles forward and inward along the machine's path, then return with control.",
+      "avoid": "Don't lose upper-back support, flare the elbows straight out or force a deeper range."
+    },
+    "deficit-pushup": {
+      "title": "Deficit push-up",
+      "video": "gmNlqsE3Onc",
+      "channel": "Renaissance Periodization",
+      "setup": "Use solid, non-slip handles or blocks at equal height. Brace from head to heels and put hands slightly outside shoulder width.",
+      "stretch": "Lower your chest between the supports to a comfortable pec stretch while keeping your trunk aligned.",
+      "finish": "Press up as a single unit, allowing the shoulder blades to move naturally; control the descent.",
+      "avoid": "Don't use unstable supports, let hips sag, or force the shoulders below their comfortable range."
+    },
+    "neutral-pulldown": {
+      "title": "Neutral-grip lat pulldown",
+      "video": "KgZqDuNx7rI",
+      "channel": "Physique Development",
+      "setup": "Use parallel-grip handles and secure thighs under the pad. Sit with a modest torso lean and a braced trunk.",
+      "stretch": "Let the elbows straighten overhead and the shoulder blades move upward naturally while maintaining control.",
+      "finish": "Draw elbows down towards your sides and bring the handle toward the upper chest; then reach overhead smoothly.",
+      "avoid": "Don't swing the torso (or turn it into a row), yank the handle, or pull behind the head.",
+      "start": 170
+    },
+    "high-row": {
+      "title": "Chest-supported high row",
+      "video": "E3wZ8mmn3Is",
+      "channel": "Forge Personal Training",
+      "setup": "Set the chest support and handles so you can pull toward the upper ribs. Use a comfortable somewhat wider elbow path.",
+      "stretch": "Reach forward so the arms extend and shoulder blades glide apart while your chest stays on the support.",
+      "finish": "Pull elbows back and slightly out toward the upper back, pause, then reach forward again.",
+      "avoid": "Don't shrug, overextend the lower back or lift your chest from the pad."
+    },
+    "incline-curl": {
+      "title": "Incline dumbbell curl",
+      "video": "aTYlqC_JacQ",
+      "channel": "Renaissance Periodization",
+      "setup": "Sit on an incline bench, back supported, with the dumbbells hanging naturally beside or a little behind your torso.",
+      "stretch": "Let the elbows straighten under control with the shoulders comfortably extended; feel the biceps lengthen.",
+      "finish": "Curl the dumbbells without swinging your upper arms forward, then lower slowly.",
+      "avoid": "Don't force your shoulders back, swing the torso or snap into elbow extension."
+    },
+    "reverse-fly": {
+      "title": "Standing cable reverse fly",
+      "video": "IaPphp40p64",
+      "channel": "Live Lean TV Daily Exercises",
+      "setup": "Set the pulleys near shoulder height, stand between them and grasp opposite handles in front with slightly bent elbows.",
+      "stretch": "Let your arms reach across in front of your body until the rear delts are stretched under cable tension.",
+      "finish": "Open the arms out to your sides in a controlled arc, maintaining the elbow bend; return slowly.",
+      "avoid": "Don't turn the movement into a row, use momentum or force your arms far behind your torso."
+    },
+    "leg-press": {
+      "title": "Leg press",
+      "video": "yZmx_Ac3880",
+      "channel": "Renaissance Periodization",
+      "setup": "Set the safety stops, feet flat on the platform, hip-width or slightly wider. Brace with the pelvis and back supported.",
+      "stretch": "Lower the platform slowly into controlled knee and hip flexion. Stop just before your pelvis curls off the pad or discomfort starts.",
+      "finish": "Press through your whole foot and straighten your legs smoothly without forcefully locking them.",
+      "avoid": "Don't bounce, lift the pelvis, let heels rise or let the knees cave inward."
+    },
+    "split-squat": {
+      "title": "Bulgarian split squat",
+      "video": "kkdmHTASZg8",
+      "channel": "Squat University",
+      "setup": "Place the rear foot on a stable bench or pad and the front foot far enough forward for a balanced stance. Hold dumbbells if appropriate.",
+      "stretch": "Lower by bending the front knee and hip, keeping the front foot flat. A controlled slight forward torso inclination can help load the front glute.",
+      "finish": "Drive through the front foot to rise, keeping the knee tracking with your toes.",
+      "avoid": "Don't push hard through the back foot, lose balance or force depth with the pelvis twisting."
+    },
+    "hip-extension": {
+      "title": "45° back extension",
+      "video": "5_ejbGfdAQE",
+      "channel": "Renaissance Periodization",
+      "setup": "Set the 45° bench pad just below your hip crease so the hips can hinge. Secure your feet and brace your trunk.",
+      "stretch": "Fold at the hips until you feel hamstrings and glutes lengthen. Maintain a comfortable, stable spinal position.",
+      "finish": "Extend at the hips until your body is approximately in line with your legs; squeeze the glutes and return slowly.",
+      "avoid": "Don't hyperextend your lower back at the top, swing or force a rounded position."
+    },
+    "db-rdl": {
+      "title": "Dumbbell Romanian deadlift",
+      "video": "aa57T45iFSE",
+      "channel": "National Academy of Sports Medicine (NASM)",
+      "setup": "Stand with feet hip width, soft knees and dumbbells in front of or beside the thighs. Brace your trunk.",
+      "stretch": "Send hips rearward, keeping the dumbbells close to the legs. Stop at the hamstring stretch before losing spinal position.",
+      "finish": "Push hips forward to stand tall without leaning back; lower slowly into the same hinge.",
+      "avoid": "Don't squat the weight down, round your back or force the dumbbells to the floor."
+    },
+    "adductor": {
+      "title": "Seated hip adduction machine",
+      "video": "CjAVezAggkI",
+      "channel": "PureGym",
+      "setup": "Sit against the backrest with feet supported and inner knees against the pads. Set a tolerable starting width using the machine's adjustment.",
+      "stretch": "Let thighs open slowly until the inner thighs lengthen comfortably. Keep the pelvis steady; do not force the range.",
+      "finish": "Squeeze thighs towards each other smoothly, then allow the pads to open under control.",
+      "avoid": "Don't bounce from the wide position, grip the pads with momentum or continue through groin pain."
+    }
+  }
+}
