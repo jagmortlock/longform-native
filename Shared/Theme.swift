@@ -27,9 +27,21 @@ struct RestCard: View {
 struct StretchGuide: View {
     let ex: Exercise
     let variant: String
+    @State private var expanded = false
     var body: some View {
         if let guide = Programme.shared.form(ex, variant: variant) {
-            DisclosureGroup {
+            VStack(alignment: .leading, spacing: 5) {
+                Button {
+                    expanded.toggle()
+                } label: {
+                    HStack {
+                        Label("Form & stretch", systemImage: "figure.strengthtraining.traditional")
+                        Spacer(minLength: 4)
+                        Image(systemName: expanded ? "chevron.up" : "chevron.down")
+                    }.foregroundStyle(neonBlue)
+                }.buttonStyle(.plain)
+                .accessibilityValue(expanded ? "Expanded" : "Collapsed")
+                if expanded {
                 #if os(iOS)
                 if let url = guide.url {
                     Link(destination: url) {
@@ -52,8 +64,7 @@ struct StretchGuide: View {
                 #if os(iOS)
                 if let extra = guide.extra, let url = extra.url { Link(extra.title, destination: url).font(.caption) }
                 #endif
-            } label: {
-                Label("Form & stretch", systemImage: "figure.strengthtraining.traditional").foregroundStyle(neonBlue)
+                }
             }
         }
     }
